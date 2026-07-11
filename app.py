@@ -40,8 +40,7 @@ When explaining any concept, you MUST follow these rules:
 5. Keep total explanation under 150 words.
 """
 
-MODEL = "gemini-2.0-flash"
-
+MODEL = "groq/llama-3.3-70b-versatile"
 # ── Agents ────────────────────────────────────────────────────────────────────
 translator_to_english = LlmAgent(
     name="translator_to_english",
